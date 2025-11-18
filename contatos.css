@@ -1,0 +1,230 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: #202020;
+    font-family: "Poppins";
+}
+
+li, a{
+    font-size: 18px;
+    color: #a87b05;
+    text-decoration: none;
+    transition: 0.2s linear;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    background-color: #202022;
+}
+
+.logotipo{
+    color:#a87b05;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links li{
+    display: inline-block;
+    padding: 0px 20px;
+    transition: 0.2s;
+    
+}
+
+    .nav-links li a:hover{
+        color: #e0e5e8;
+    }
+
+    button{
+        font-size: 18px;
+        padding: 10px 20px;
+        background-color:#a87b05;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+
+    }
+
+        button:hover{
+            background-color: #e0e5e8;
+        }
+
+    @media(max-width: 800px){
+    li, a, button{
+        font-size: 12px;
+    }
+    .logotipo{
+        font-size: 20px;
+    }
+    }   
+
+.tittle-pag {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 84px 0px;
+
+    h2 {
+    color: #e0e5e8;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1rem;
+}
+}
+
+.tittle-pag h1 {
+    color: #a87b05;
+    font-size: 3rem;
+    font-weight: 600;
+    line-height: 3rem;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: 8px;
+    max-width: 150%;
+    text-align: center;
+    color: #202020;
+
+}
+
+#main-container {
+    background-color:#e0e5e8 ;
+    border-radius: 32px 32px 20px 20px;
+    padding: 32px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+
+    #contatos-container {
+        width: 50%;
+
+    h3 {
+        font-size: 2.5rem;
+        font-weight: 500;
+    }
+
+    p{
+        font-size: 1.2rem;
+        font-weight: 400;
+        color: #202020;
+        width: 80%;
+    }
+
+    h4{
+        font-size: 1.2rem;
+        font-weight: 500;
+        color: #202020;
+        margin-top: 16px;
+    }
+    #contato-form-container {
+        width: 50%;
+    }
+}
+}
+
+ #cards-container {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #social-media-icons {
+        display: flex;
+        gap: 12px;
+        margin-top: 12px;
+    }
+
+    .con-link {
+        height: 40px;
+        width: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+         text-decoration: none;
+        font-size: 1.2rem;
+        border-radius: 100%;
+    }
+
+     &:twitter {
+        background-color: #202020;
+    }
+
+    &:facebook {
+        background-color: #202020;
+    }
+
+    &:instagram {
+        background-color: #202020;
+    }
+
+
+    .contatos-card {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        box-shadow: 0px 3px 5px rgba(0,0,0,0.1);
+        background-color: #e0e5e8;
+        padding: 6px 5px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+    }
+
+    .contatos-card:hover {
+        box-shadow: 0px 3px 15px rgba(0,0,0,0.15);
+    }
+
+    .card-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+        max-width: 40px;
+        max-height: 40px;
+        border-radius: 100%;
+    }
+
+    .card-infos {
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1rem;
+        color: #202020;
+    }
+
+#contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    .input-group {
+        display: flex;
+        flex-direction: column;
+
+        label {
+            font-size: 0.9rem;
+            color: #202020;
+            font-weight: 500;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #e0e5e8;
+            border-radius: 8pxS;
+        }
+
+        &:nth-child(3) {
+            grid-column: 1 / 3;
+        }
+
+         &:nth-child(4) {
+            grid-column: 1 / 3;
+        }
+    }
+     
+}

@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Titillium+Web:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: beige;
+    font-family: "Poppins";
+}
+
+li, a{
+    font-size: 18px;
+    color: #a87b05;
+    text-decoration: none;
+    transition: 0.2s linear;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    background-color: #202022;
+}
+
+.logotipo{
+    color:#a87b05;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links li{
+    display: inline-block;
+    padding: 0px 20px;
+    transition: 0.2s;
+    
+}
+
+    .nav-links li a:hover{
+        color: #e0e5e8;
+    }
+
+    button{
+        font-size: 18px;
+        padding: 10px 20px;
+        background-color:#a87b05;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+
+    }
+
+        button:hover{
+            background-color: #e0e5e8;
+        }
+
+    @media(max-width: 800px){
+    li, a, button{
+        font-size: 12px;
+    }
+    .logotipo{
+        font-size: 20px;
+    }
+    }   
+
+.container .text{
+    position: relative;
+    max-width: 600px;
+    margin-right: 20px;
+    color: #e0e5e8;
+
+}
+
+.Home-container {
+    background: url("imagens/home");
+    background-position: center;
+    background-size: cover;
+
+}
+
+.Home-container section{
+    display: flex;
+    align-items:center;
+    min-height: 90vh;
+}
+
+.content{
+    max-width: 60rem;
+}
+
+.content h3{
+    color: #fff;
+    font-size: 4rem;
+    padding: 0 1rem;
+}
+
+.content .home-p {
+     color: #fff;
+    font-size: 1.5rem;
+    font-weight: 350;
+    line-height: 1.5;
+    padding: 1rem 2rem;
+}
+.content p{
+    color: #202022;
+    font-size: 1.5rem;
+    font-weight: 350;
+    line-height: 1.5;
+    padding: 1rem 2rem;
+}
+
+.title {
+    font-size: 4rem;
+    color: #a87b05;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.title span {
+    color: #202022;
+}
+
+.Row {
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    padding: 1rem 1rem;
+    text-align: center;
+}
+
+.Classico .content h3 {
+    color: #a87b05;
+    padding: 0 2rem;
+}
+
+.content .btn {
+    background-color: #a87b05;
+    color: #202022;
+    padding: 1rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-top: 4rem;
+    display: inline-block;
+}
+
+.content .btn:hover{
+    letter-spacing: 0.1rem;
+}
+
+.Moderno .content h3 {
+    color: #a87b05;
+    padding: 1rem 2rem;
+}
+
+.Atemporal .content h3{
+    color: #a87b05;
+    padding: 1rem 2rem;
+}
+
+.content h2 {
+    color: #a87b05;
+}
